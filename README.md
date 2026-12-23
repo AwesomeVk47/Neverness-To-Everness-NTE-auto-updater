@@ -17,4 +17,4 @@ pyautogui
 opencv-python
 numpy
 (install these ones by running the following in cmd after installing python):
-'pip install easyocr pyautogui opencv-python numpy'
+`pip install easyocr pyautogui opencv-python numpy`
