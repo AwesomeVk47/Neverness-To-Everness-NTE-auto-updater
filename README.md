@@ -38,5 +38,9 @@ NOTE2: The game must launch in **keyboard and mouse mode.**
 ### **How to download?**  
 Under the "Code" button..click the "download as zip" button
 
+### **How to use?**  
+just double click "NTE_update_starter.bat"
+
+
 ### **Limitations**  
 The pc has to be undisturbed- you cannot use your pc while this script is running, all windows except the launcher / game window should be minimized.
