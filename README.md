@@ -14,13 +14,13 @@ Ever wanted that this game would completely update itself without any manual Int
 This python script looks at the screen and interacts with the launcher using mouse clicks purely for the sole purpose of updating the game without any intervention.
 
 ### **PREREQUISITES:**
-**Python** (install this in the official website)  
-**gsudo** (https://github.com/gerardog/gsudo/releases) (get the gsudo.setup.x64.msi under "Assets")  
+- **Python** (install this in the official website)  
+- **gsudo** (https://github.com/gerardog/gsudo/releases) (get the gsudo.setup.x64.msi under "Assets")  
 
-**easyocr**  
-**pyautogui**  
-**opencv-python**  
-**numpy**  
+- **easyocr**  
+- **pyautogui**  
+- **opencv-python**  
+- **numpy**  
 (install these ones by running the following in cmd after installing python):  
 `pip install easyocr pyautogui opencv-python numpy`
 
