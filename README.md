@@ -14,7 +14,7 @@ Ever wanted that this game would completely update itself without any manual Int
 This python script looks at the screen and interacts with the launcher using mouse clicks purely for the sole purpose of updating the game without any intervention.
 
 ### **PREREQUISITES:**
-- **Python** (install this in the official website)  
+- **Python** (install this from the official website)  
 - **gsudo** (https://github.com/gerardog/gsudo/releases) (get the gsudo.setup.x64.msi under "Assets")  
 
 - **easyocr**  
@@ -37,3 +37,6 @@ NOTE2: The game must launch in **keyboard and mouse mode.**
 
 ### **How to download?**  
 Under the "Code" button..click the "download as zip" button
+
+### **Limitations**  
+The pc has to be undisturbed- you cannot use your pc while this script is running, all windows except the launcher / game window should be minimized.
