@@ -29,3 +29,5 @@ then in your pc settings app go to System > Display, change the resolution to 19
 NOTE: The game must be in fullscreen or borderless windowed at 1080p resolution (if you have changed these before and cannot change config now because an update is pending, you can change these via the game configs).
 NOTE2: The game must launch in keyboard and mouse mode.
 
+How to download?
+Under the "Code" button..click the "download as zip" button
