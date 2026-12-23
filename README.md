@@ -3,6 +3,10 @@ Script That can Fully auto update NTE unattended
 
 
 
+https://github.com/user-attachments/assets/d7683d67-fe97-43c4-9e85-fe31eda7791f
+
+
+
 What is this?:
 Ever wanted that this game would completely update itself without any manual Intervention? if yes, here is your answer!
 
@@ -18,3 +22,8 @@ opencv-python
 numpy
 (install these ones by running the following in cmd after installing python):
 `pip install easyocr pyautogui opencv-python numpy`
+
+Things to do before running the script:
+
+
+
