@@ -1,0 +1,1 @@
+gsudo "NTE_upater.bat"
