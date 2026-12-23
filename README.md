@@ -7,13 +7,13 @@ https://github.com/user-attachments/assets/d7683d67-fe97-43c4-9e85-fe31eda7791f
 
 
 
-What is this?:
+**What is this?:**
 Ever wanted that this game would completely update itself without any manual Intervention? if yes, here is your answer!
 
-What does it do?
+**What does it do?**
 This python script looks at the screen and interacts with the launcher using mouse clicks purely for the sole purpose of updating the game without any intervention.
 
-PREREQUISITES:
+**PREREQUISITES:**
 Python (install this in the official website)
 gsudo (https://github.com/gerardog/gsudo/releases) (get the gsudo.setup.x64.msi under "Assets")
 
@@ -25,7 +25,7 @@ numpy
 `pip install easyocr pyautogui opencv-python numpy`
 
 
-Things to do before running the script:
+##**Things to do before running the script:**
 Make a shortcut of your game (IMPORTANT) such that clicking it opens the launcher with the the game, then rename it to "NTE launcher" and paste it where you downloaded the script, overwrite if asked. then enter both the sub-folders and paste it in there too.
 then in your pc settings app go to System > Display, change the resolution to 1920x1080, scale to 100% and orientation to "Landscape" (these are temporary and can be reverted once update is over)
 NOTE: The game must be in fullscreen or borderless windowed at 1080p resolution (if you have changed these before and cannot change config now because an update is pending, you can change these via the game configs).
