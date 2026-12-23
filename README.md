@@ -33,4 +33,3 @@ NOTE2: The game must launch in keyboard and mouse mode.
 
 How to download?
 Under the "Code" button..click the "download as zip" button
-
