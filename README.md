@@ -15,6 +15,7 @@ This python script looks at the screen and interacts with the launcher using mou
 
 PREREQUISITES:
 Python (install this in the official website)
+gsudo (https://github.com/gerardog/gsudo/releases) (get the gsudo.setup.x64.msi under "Assets")
 
 easyocr
 pyautogui
@@ -22,6 +23,7 @@ opencv-python
 numpy
 (install these ones by running the following in cmd after installing python):
 `pip install easyocr pyautogui opencv-python numpy`
+
 
 Things to do before running the script:
 Make a shortcut of your game (IMPORTANT) such that clicking it opens the launcher with the the game, then rename it to "NTE launcher" and paste it where you downloaded the script, overwrite if asked. then enter both the sub-folders and paste it in there too.
