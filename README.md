@@ -31,7 +31,7 @@ Make a **shortcut of your game (IMPORTANT)** such that clicking it opens the lau
 
 then in your pc settings app go to System > Display, change the resolution to **1920x1080**, **scale to 100%** and orientation to **"Landscape"** (these are temporary and can be reverted once update is over)  
 
-NOTE: The game must be in **fullscreen or borderless windowed at 1080p resolution** (if you have changed these before and cannot change config now because an update is pending, you can change these via the game configs).  
+NOTE: The game must be in **fullscreen or borderless windowed at 1080p resolution** (if you have changed these before and cannot change config now because an update is pending, you can change these via the game config file).  
 
 NOTE2: The game must launch in **keyboard and mouse mode.**  
 
