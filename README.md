@@ -50,7 +50,7 @@ The pc has to be undisturbed- you cannot use your pc while this script is runnin
 
 ### **FAQ:**
 Q: I press update in the launcher and the game updates, why do i need this?  
-A: This script updates the game from launcher, opens it, does the in game download, compiling shaders and everything so the next time you boot up the game, its ready to go!
+A: This script updates the game from launcher, opens it, does the in game download, compiling shaders and everything so the next time you boot up the game, its ready to go! plus it can also retry the download in launcher if it fails for some reason.
 
 Q: I want to use my pc, but the script is running!  
 A: Just close the script and put the game download in background or close it, your wish!, once you are done with the pc you can fully close the game and launcher (yes that is needed!) and execute the script again, you should not loose any download progress. 
